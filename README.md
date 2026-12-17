@@ -1,6 +1,6 @@
 # Filer
 
-A full-featured, controller-first file manager for **muOS** on Anbernic XX handheld devices (RG35XX, RG40XX, and similar). Built with Python and pygame, it renders directly to the device framebuffer (`/dev/fb0`) for fast, low-latency navigation without a desktop environment.
+A full-featured, controller-first file manager for **muOS** on Anbernic XX handheld devices (RG35XX, RG40XX, and similar). Built with Python and pygame, it renders directly to the device framebuffer (`/dev/fb0`) for fast, low-latency navigation without a desktop environment. **Download Link**: https://github.com/JacobEnnis96/Filer/releases/download/v0.5/Filer.muxapp
 
 ## Features
 
