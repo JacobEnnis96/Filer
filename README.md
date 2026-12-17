@@ -21,7 +21,7 @@ A full-featured, controller-first file manager for **muOS** on Anbernic XX handh
 
 Filer is distributed as a `.muxapp` package, installed through muOS's built-in Archive Manager:
 
-1. **Download** `Filer.muxapp` from the release page.
+1. **Download** `Filer.muxapp` from the release page or the link at the top of this Readme.
 2. **Copy it to your SD card** into the `ARCHIVE` folder:
    - SD1: `/mnt/mmc/ARCHIVE`
    - SD2: `/mnt/sdcard/ARCHIVE`
